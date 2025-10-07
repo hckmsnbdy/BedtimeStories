@@ -4,15 +4,45 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="87af917c-ac4f-4d6c-856d-191107cb79a4" name="Changes" comment="" />
+    <list default="true" id="87af917c-ac4f-4d6c-856d-191107cb79a4" name="Changes" comment="Initial Commit">
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/BedtimeStories.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/DataFiles/employees.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/DataFiles/goldilocks.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/goldilocks.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/DataFiles/hansel_and_gretel.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/hansel_and_gretel.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/DataFiles/inventory.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/DataFiles/mary_had_a_little_lamb.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/mary_had_a_little_lamb.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/DataFiles/products.csv" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "hckmsnbdy"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/hckmsnbdy/BedtimeStories",
+    "accountId": "d257d66d-fe05-471f-82db-9a0c23920f56"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 1
 }]]></component>
@@ -24,11 +54,18 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.BedtimeStories.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Student\pluralsight\workbook-3\BedtimeStories\src\main\resources" />
+    </key>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -38,6 +75,19 @@
       <option name="presentableId" value="Default" />
       <updated>1759844388948</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial Commit">
+      <option name="closed" value="true" />
+      <created>1759844515686</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759844515686</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial Commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial Commit" />
   </component>
 </project>
